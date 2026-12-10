@@ -8,6 +8,7 @@ OpenAI-compatible image generation and editing APIs served on [Modal](https://mo
 | --- | --- | --- |
 | [`flux_3_klein/`](flux_3_klein/README.md) | `Flux-3-Klein-API` | `black-forest-labs/flux-3-image-klein` |
 | [`qwen_image_2_1/`](qwen_image_2_1/README.md) | `Qwen-Image-2.1-API` | `Qwen/Qwen-Image-2.1` |
+| [`ideogram_4_6/`](ideogram_4_6/README.md) | `Ideogram-4.6-Dev-API` | `ideogram-ai/Ideogram-4.6-dev` |
 
 ## Shared Endpoints
 
